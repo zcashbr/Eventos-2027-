@@ -22,10 +22,6 @@ Encontrou um evento, uma mudança de data ou uma informação desatualizada?
 
 As informações devem ser atualizadas após conferência da fonte. Se a data ainda não foi anunciada, sinalize isso em vez de estimá-la.
 
-## Sobre as datas
-
-No painel, a data começa em **AAAA-MM-DD** para que a ordenação textual siga a cronologia; depois da barra vertical, a data aparece no formato brasileiro **DD/MM/AAAA**. Em intervalos, o dia inicial e o final aparecem juntos. Eventos sem data confirmada ficam identificados como pendentes.
-
 ## Escopo
 
 Este repositório acompanha eventos relacionados a cripto, blockchain, fintech, tecnologia e criação de conteúdo no Brasil em 2027. As informações podem mudar; consulte a fonte oficial do evento antes de planejar participação ou divulgação.
