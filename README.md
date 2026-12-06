@@ -5,11 +5,10 @@ Pesquisa colaborativa para acompanhar eventos de criptomoedas, blockchain, finte
 ## Acesse os eventos
 
 - [Planilha principal no Google Sheets](https://docs.google.com/spreadsheets/d/18tw8VXO3bCrNyQEIG8RJcYkOvwqJBnEK4XA1qd7b69E/edit?usp=sharing)
-- [Cópia Excel no repositório](Calend%C3%A1rio%20de%20Eventos%20Brasil%202027%20-%20Zcash%20Brasil.xlsx)
 - [Painel de acompanhamento do projeto](https://github.com/orgs/zcashbr/projects/1/views/1)
 - [Issues do repositório](https://github.com/zcashbr/Eventos-2027-/issues)
 
-A planilha principal tem três abas: **Tecnologia e Fintech Zcash**, **Creators e Streamers LiveZEC 2027** e **Outros eventos 2027**. O arquivo Excel deste repositório é uma cópia exportada da planilha principal; consulte o Google Sheets para ver a versão mais recente.
+A planilha do Google Sheets é a fonte oficial para atualização dos dados e contém três abas: **Tecnologia e Fintech Zcash**, **Creators e Streamers LiveZEC 2027** e **Outros eventos 2027**. A tabela do painel deve acompanhar as informações registradas nela.
 
 O painel ajuda a acompanhar os eventos, seu status e as datas conhecidas. Itens marcados como **Aguardando Anúncio** ainda precisam de confirmação oficial da edição ou das datas.
 
