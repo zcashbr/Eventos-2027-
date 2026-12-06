@@ -22,7 +22,7 @@ As informações devem ser atualizadas após conferência da fonte. Se a data ai
 
 ## Sobre as datas
 
-As datas são apresentadas no formato brasileiro **DD/MM/AAAA**. Em intervalos, o dia inicial e o final aparecem juntos; eventos sem data confirmada ficam identificados como pendentes.
+No painel, a data começa em **AAAA-MM-DD** para que a ordenação textual siga a cronologia; depois da barra vertical, a data aparece no formato brasileiro **DD/MM/AAAA**. Em intervalos, o dia inicial e o final aparecem juntos. Eventos sem data confirmada ficam identificados como pendentes.
 
 ## Escopo
 
