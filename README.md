@@ -1,14 +1,17 @@
 # Eventos de cripto e tecnologia no Brasil — 2027
 
-Pesquisa colaborativa para acompanhar eventos de criptomoedas, blockchain, fintech e tecnologia previstos no Brasil em 2027.
+Pesquisa colaborativa para acompanhar eventos de criptomoedas, blockchain, fintech, tecnologia e criação de conteúdo previstos no Brasil em 2027.
 
-## Acesse o calendário
+## Acesse os eventos
 
-- [Planilha completa de eventos](Calend%C3%A1rio%20de%20Eventos%20Brasil%202027%20-%20Zcash%20Brasil.xlsx)
+- [Planilha principal no Google Sheets](https://docs.google.com/spreadsheets/d/18tw8VXO3bCrNyQEIG8RJcYkOvwqJBnEK4XA1qd7b69E/edit?usp=sharing)
+- [Cópia Excel no repositório](Calend%C3%A1rio%20de%20Eventos%20Brasil%202027%20-%20Zcash%20Brasil.xlsx)
 - [Painel de acompanhamento do projeto](https://github.com/orgs/zcashbr/projects/1/views/1)
 - [Issues do repositório](https://github.com/zcashbr/Eventos-2027-/issues)
 
-A planilha reúne os eventos pesquisados. O painel ajuda a acompanhar cada registro, seu status e as datas conhecidas. Itens marcados como **Aguardando Anúncio** ainda precisam de confirmação oficial da edição ou das datas.
+A planilha principal tem três abas: **Tecnologia e Fintech Zcash**, **Creators e Streamers LiveZEC 2027** e **Outros eventos 2027**. O arquivo Excel deste repositório é uma cópia exportada da planilha principal; consulte o Google Sheets para ver a versão mais recente.
+
+O painel ajuda a acompanhar os eventos, seu status e as datas conhecidas. Itens marcados como **Aguardando Anúncio** ainda precisam de confirmação oficial da edição ou das datas.
 
 ## Como contribuir
 
@@ -26,4 +29,4 @@ No painel, a data começa em **AAAA-MM-DD** para que a ordenação textual siga 
 
 ## Escopo
 
-Este repositório acompanha eventos relacionados a cripto, blockchain e tecnologia no Brasil em 2027. As informações podem mudar; consulte a fonte oficial do evento antes de planejar participação ou divulgação.
+Este repositório acompanha eventos relacionados a cripto, blockchain, fintech, tecnologia e criação de conteúdo no Brasil em 2027. As informações podem mudar; consulte a fonte oficial do evento antes de planejar participação ou divulgação.
